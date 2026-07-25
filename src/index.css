@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", system-ui, -apple-system, sans-serif;
+  --color-neon-blue: #00f0ff;
+  --color-neon-green: #39ff14;
+  --color-neon-pink: #ff007f;
+  --color-neon-purple: #9d00ff;
+  --color-cyber-bg: #0d0e15;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cyber-bg);
+  background-image: radial-gradient(circle at 50% 50%, #1a1b3a 0%, #0d0e15 80%);
+  min-height: 100vh;
+}
+
+/* Custom neon drop shadows for extra glow and polish */
+.shadow-neon-blue {
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.25), inset 0 0 10px rgba(0, 240, 255, 0.05);
+}
+
+.shadow-neon-green {
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.25), inset 0 0 10px rgba(57, 255, 20, 0.05);
+}
+
+.shadow-neon-pink {
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.25), inset 0 0 10px rgba(255, 0, 127, 0.05);
+}
+
+.shadow-neon-purple {
+  box-shadow: 0 0 15px rgba(157, 0, 255, 0.25), inset 0 0 10px rgba(157, 0, 255, 0.05);
+}
+
+/* Glassmorphism scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(20, 21, 33, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(157, 0, 255, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(157, 0, 255, 0.6);
+}
+

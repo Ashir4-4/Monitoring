@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مانیتورینگ انبار",
+  "description": "سامانه مانیتورینگ متریال و کالا شرکت حفاری استوان کیش همراه با امکان ارسال گزارش به تلگرام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
